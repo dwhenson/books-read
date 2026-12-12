@@ -1,7 +1,7 @@
 ---
 title: "No Longer at Ease"
 author: "Chinua Achebe"
-date: '2026-10-31'
+date: '2026-12-01'
 completed: true
 audiobook: false
 category: "fiction"
