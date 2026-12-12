@@ -1,7 +1,7 @@
 ---
-title: "The Day of the Jackel"
+title: "The Day of the Jackal"
 author: "Frederick Forsyth"
-date: '2026-12-08'
+date: "2026-12-08"
 completed: true
 audiobook: false
 category: "fiction"

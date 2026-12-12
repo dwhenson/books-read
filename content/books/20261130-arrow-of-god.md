@@ -1,7 +1,7 @@
 ---
 title: "Arrow of God"
 author: "Chinua Achebe"
-date: '2026-11-31'
+date: '2026-11-30'
 completed: true
 audiobook: false
 category: "fiction"
